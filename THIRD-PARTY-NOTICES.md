@@ -1,4 +1,4 @@
-#Third-Party Notices (ifoiaswm-bu)
+# Third-Party Notices (ifoiaswm-bu)
 
 This software redistributes / includes content provided by other people.
 I used the following:
@@ -22,4 +22,4 @@ ifoiaswm-bu is an independently developed project, not an official TurboWarp or 
 The license of ifoiaswm-bu's original code does not replace or override the licenses of third-party components.
 Users redistributing or modifying bundled third-party components must comply with their applicable licenses.
 
-##Please contact me if You have questions about the product.
+## Please contact me if You have questions about the product.
